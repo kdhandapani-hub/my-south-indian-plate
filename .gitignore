@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv/
+eval/results/
+eval/reviews/
+.DS_Store
+outputs/
+*.xlsx
+*.xls
+*.pdf
+*.zip

@@ -1,0 +1,26 @@
+{
+  "generated_from": [
+    {
+      "path": "eval/results/agent_pilot_v0.1.json",
+      "sha256": "9931631f0205df597cea7139ae426c43984c1e7fc647cdbe768d9de18be73dbb"
+    },
+    {
+      "path": "eval/results/agent_pilot_v0.2.json",
+      "sha256": "06f6fbcba3d384a170eb1809f5ac5f2e776ac8cefaf6e407f432f5120f9ffcec"
+    }
+  ],
+  "dataset_sha256": "a3d20a3e127caba8f7245a2d8c9a35a1b29cbda87e24e95c67c93bdbb9d379c5",
+  "summary": {
+    "cases": 12,
+    "agent_complete": 12,
+    "numeric_cases": 4,
+    "numeric_passes": 4,
+    "verified_traces": 12,
+    "behavior_reviews_pending": 12,
+    "overall_quality_score": null,
+    "reported_total_tokens": 26871,
+    "estimated_cost_usd": null
+  },
+  "artifact": "docs/evidence/progress.html",
+  "status": "development_evidence_not_final_submission"
+}

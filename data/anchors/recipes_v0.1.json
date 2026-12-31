@@ -1,0 +1,507 @@
+{
+  "dataset_version": "anchors-v0.1",
+  "prepared_date": "2026-11-04",
+  "source_sha256": {
+    "nutrients": "65f91911de09ebdb4b80c4a3dc3ff372a35420e05444239d8df8a42e8b5b9ecf",
+    "servings": "779a1ecccd07dcf82537c2888bbd58b35f925107894d9f4d26f125da958e125e",
+    "ingredients": "5cc0e914c2660b165f25b539e12e7cfba092379a76504d8f068c0f23f7b64aff",
+    "code": "1d341668c5b146457c8d5e0e159987acae644ca828a3d14c00c446c6b9187a62"
+  },
+  "global_limits": [
+    "Source-defined recipe estimates only; no physical cooked-weight validation.",
+    "Upstream missing-to-zero handling prevents absence claims.",
+    "Original manuals and ingredient-level nutrients were not independently reconstructed.",
+    "Source-file redistribution terms unresolved; local research artifacts only."
+  ],
+  "recipes": [
+    {
+      "recipe_id": "ASC144",
+      "name": "Idli",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 132
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 143
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1280,
+            1281,
+            1282,
+            1283
+          ]
+        }
+      },
+      "source_unit": "idli",
+      "batch_servings": 2,
+      "units_per_serving": 4,
+      "original_serving_size": "2 to 3",
+      "serving_source_remarks": [
+        "size of servings from back of the manual",
+        null
+      ],
+      "source_batch_ingredient_mass_g": 200.5,
+      "source_unit_ingredient_mass_g": 25.0625,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 34.46977615356445,
+        "carb_g": 7.062000274658203,
+        "protein_g": 1.16225004196167,
+        "fat_g": 0.08349999785423279,
+        "fibre_g": 0.5787500143051147
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 8.4877013785e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 5.364417978125e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 7.5697898919375e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 5.960464449e-10,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 5.8625e-17,
+          "pass": true
+        }
+      },
+      "exact_duplicate_ingredient_groups": 0,
+      "flags": [
+        "Serving-size field changed from original 2–3 to 4 idlis; batch has 2 servings. Unit values refer to 1/8 batch, not a measured home idli."
+      ],
+      "ingredient_names": [
+        "Rice",
+        "Washed urad dal",
+        "Salt",
+        "Water"
+      ],
+      "qualified_reviewer": null,
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP148",
+      "name": "Plain dosa",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 504
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 569
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5515,
+            5516,
+            5517,
+            5518,
+            5519,
+            5520
+          ]
+        }
+      },
+      "source_unit": "dosa",
+      "batch_servings": 2,
+      "units_per_serving": 2,
+      "original_serving_size": 2,
+      "serving_source_remarks": [
+        "serving unit - guessed",
+        null
+      ],
+      "source_batch_ingredient_mass_g": 144.5,
+      "source_unit_ingredient_mass_g": 36.125,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 137.6022186279297,
+        "carb_g": 23.14846420288086,
+        "protein_g": 3.7340126037597656,
+        "fat_g": 3.045650005340576,
+        "fibre_g": 1.8891874551773071
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.182556173875e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.764297485525e-06,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.5020370474125e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 7.98702242725e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.549720752375e-08,
+          "pass": true
+        }
+      },
+      "exact_duplicate_ingredient_groups": 0,
+      "flags": [
+        "Serving unit explicitly marked guessed.",
+        "Oil/Butter ingredient mapped to unsalted butter; dairy exclusion fails for this variant.",
+        "Raw rice ingredient mapped to parboiled rice.",
+        "No water row in listed ingredients; cooked-gram interpretation is unsupported."
+      ],
+      "ingredient_names": [
+        "Rice (raw, milled)",
+        "Rice paraboiled sela",
+        "Black gram dehusked",
+        "Fenugreek seeds",
+        "Salt",
+        "Oil/Butter"
+      ],
+      "qualified_reviewer": null,
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC167",
+      "name": "Sambar",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 153
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 164
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1510,
+            1511,
+            1512,
+            1513,
+            1514,
+            1515,
+            1516,
+            1517,
+            1518,
+            1519,
+            1520,
+            1521,
+            1522,
+            1523,
+            1524,
+            1525,
+            1526,
+            1527,
+            1528,
+            1529
+          ]
+        }
+      },
+      "source_unit": "bowl",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "original_serving_size": 1,
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "source_batch_ingredient_mass_g": 514.5,
+      "source_unit_ingredient_mass_g": 257.25,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 249.32276916503906,
+        "carb_g": 27.18551254272461,
+        "protein_g": 8.618037223815918,
+        "fat_g": 11.274487495422363,
+        "fibre_g": 9.05931282043457
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 8.0108642185e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 2.5987625273e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 6.771087646815e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 4.184246051175e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.79817390254e-07,
+          "pass": true
+        }
+      },
+      "exact_duplicate_ingredient_groups": 0,
+      "flags": [
+        "This is a coconut-containing sambar variant.",
+        "Bowl weight is not physically measured; retain source-defined unit only."
+      ],
+      "ingredient_names": [
+        "Channa dal",
+        "Urad dal",
+        "Arhar dal",
+        "Brinjal",
+        "Drumsticks",
+        "Lady's finger",
+        "Tomato",
+        "Tamarind",
+        "Curry leaves",
+        "Onion",
+        "Asafoetida",
+        "Red chilli (whole)",
+        "Coriander seed",
+        "Fenugreek seeds",
+        "Turmeric powder",
+        "Coconut (fresh)",
+        "Mustard seeds",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "qualified_reviewer": null,
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP176",
+      "name": "Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru)",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 521
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 592
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5803,
+            5804,
+            5805,
+            5806,
+            5807,
+            5808,
+            5809,
+            5810,
+            5811,
+            5812,
+            5813,
+            5814,
+            5815,
+            5816,
+            5817,
+            5818,
+            5819,
+            5820
+          ]
+        }
+      },
+      "source_unit": "curry bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "original_serving_size": 1,
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "source_batch_ingredient_mass_g": 389.87,
+      "source_unit_ingredient_mass_g": 389.87,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 104.25333404541016,
+        "carb_g": 13.137665748596191,
+        "protein_g": 4.411891937255859,
+        "fat_g": 3.437947988510132,
+        "fibre_g": 6.2208170890808105
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 6.50405838979e-08,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.46558005461e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 2.31480598977e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.730322835282e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.1039247492596e-07,
+          "pass": true
+        }
+      },
+      "exact_duplicate_ingredient_groups": 0,
+      "flags": [
+        "Two similar red-chilli ingredient entries require original-manual review; do not automatically deduplicate.",
+        "Curry-bowl weight is not physically measured."
+      ],
+      "ingredient_names": [
+        "Red gram dal",
+        "Tomato",
+        "Tamarind",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Garlic",
+        "Ginger",
+        "Asafoetida",
+        "Red chilli whole",
+        "Whole red chilli",
+        "Coriander seeds",
+        "Cumin seeds",
+        "Pepper corns",
+        "Mustard seeds",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "qualified_reviewer": null,
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "OSR103",
+      "name": "Moong bean dosa (Pesarattu)",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 885
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 967
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            9556,
+            9557,
+            9558,
+            9559,
+            9560,
+            9561,
+            9562,
+            9563,
+            9564,
+            9565,
+            9566
+          ]
+        }
+      },
+      "source_unit": "pesarattu",
+      "batch_servings": 14,
+      "units_per_serving": 1,
+      "original_serving_size": "",
+      "serving_source_remarks": [
+        "serving unit - guessed",
+        null
+      ],
+      "source_batch_ingredient_mass_g": 371.79,
+      "source_unit_ingredient_mass_g": 26.556428571428572,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 75.93962097167969,
+        "carb_g": 8.473109245300293,
+        "protein_g": 3.2713518142700195,
+        "fat_g": 3.097903251647949,
+        "fibre_g": 1.6041226387023926
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 2.815464567232143e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.1964394712080716e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 4.9018859798835716e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.1731556497253571e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.5398434189892858e-08,
+          "pass": true
+        }
+      },
+      "exact_duplicate_ingredient_groups": 1,
+      "flags": [
+        "Exact green-chilli ingredient duplicate requires review.",
+        "Two cumin entries may represent separate steps or duplication; unresolved.",
+        "Contains ghee; not a dairy-free variant.",
+        "Fresh ginger description mapped to ground ginger.",
+        "Whole moong description mapped to green gram dal.",
+        "Serving unit explicitly marked guessed.",
+        "Original recipe page could not be inspected (HTTP 403)."
+      ],
+      "ingredient_names": [
+        "Raw rice",
+        "Whole moong dal",
+        "Green chillies",
+        "Green chillies",
+        "Onion",
+        "Cumin seeds",
+        "Cumin seeds",
+        "Ginger",
+        "Oil",
+        "Salt",
+        "Ghee"
+      ],
+      "qualified_reviewer": null,
+      "clinical_validation": false
+    }
+  ]
+}

@@ -1,0 +1,4982 @@
+{
+  "dataset_version": "library-v0.2",
+  "prepared_date": "2026-11-15",
+  "source_sha256": {
+    "nutrients": "65f91911de09ebdb4b80c4a3dc3ff372a35420e05444239d8df8a42e8b5b9ecf",
+    "servings": "779a1ecccd07dcf82537c2888bbd58b35f925107894d9f4d26f125da958e125e",
+    "ingredients": "5cc0e914c2660b165f25b539e12e7cfba092379a76504d8f068c0f23f7b64aff",
+    "code": "1d341668c5b146457c8d5e0e159987acae644ca828a3d14c00c446c6b9187a62"
+  },
+  "validation_scope": "Source joins, ingredient mappings, source-unit arithmetic and triage; not independent nutrient reconstruction or clinical approval.",
+  "limits": [
+    "Unmeasured cooked yield: source units only; no cooked-gram scaling.",
+    "Missing-to-zero upstream handling: numeric completeness does not prove nutrient or allergen completeness.",
+    "No inferred total sugar, glucose response, age-derived targets or allergy clearance.",
+    "Dataset reuse permission unresolved: local research only."
+  ],
+  "recipes": [
+    {
+      "recipe_id": "ASC144",
+      "name": "Idli",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "idli",
+      "batch_servings": 2,
+      "units_per_serving": 4,
+      "source_batch_units": 8.0,
+      "source_batch_ingredient_mass_g": 200.5,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 34.46977615356445,
+        "carb_g": 7.062000274658203,
+        "protein_g": 1.16225004196167,
+        "fat_g": 0.08349999785423279,
+        "fibre_g": 0.5787500143051147
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 8.4877013785e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 5.364417978125e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 7.5697898919375e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 5.960464449e-10,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 5.8625e-17,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Rice",
+        "Washed urad dal",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1280,
+          "name": "Rice",
+          "amount": 60,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 1281,
+          "name": "Washed urad dal",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 1282,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 1283,
+          "name": "Water",
+          "amount": 120,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 132
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 143
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1280,
+            1281,
+            1282,
+            1283
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        "size of servings from back of the manual",
+        null
+      ],
+      "flags": [
+        "Serving-size field changed from original 2–3 to 4 idlis; batch has 2 servings. Unit values refer to 1/8 batch, not a measured home idli."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP579",
+      "name": "Semolina idli (Suji/Rava idli)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "idli",
+      "batch_servings": 2,
+      "units_per_serving": 4,
+      "source_batch_units": 8.0,
+      "source_batch_ingredient_mass_g": 237.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 61.14316177368164,
+        "carb_g": 9.975062370300293,
+        "protein_g": 2.768343687057495,
+        "fat_g": 1.0290937423706055,
+        "fibre_g": 1.7318750619888306
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 2.11715698675e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 5.72204582125e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 8.58306885075e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.2782555425e-09,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.708766937375e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "dairy",
+        "peanut",
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Semolina",
+        "Bengal dram dal",
+        "Spinach",
+        "Peanuts",
+        "Curd",
+        "Red chilli Powder",
+        "Cooking soda",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 8521,
+          "name": "Semolina",
+          "amount": 90,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 8522,
+          "name": "Bengal dram dal",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "B001",
+          "mapped_food_name": "Bengal gram, dal (Cicer arietinum)"
+        },
+        {
+          "source_row": 8523,
+          "name": "Spinach",
+          "amount": 40,
+          "unit": "g",
+          "mapped_food_code": "C033",
+          "mapped_food_name": "Spinach (Spinacia oleracea)"
+        },
+        {
+          "source_row": 8524,
+          "name": "Peanuts",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "H012",
+          "mapped_food_name": "Ground nut (Arachis hypogea)"
+        },
+        {
+          "source_row": 8525,
+          "name": "Curd",
+          "amount": 75,
+          "unit": "g",
+          "mapped_food_code": "L520",
+          "mapped_food_name": "Yogurt, whole milk, plain"
+        },
+        {
+          "source_row": 8526,
+          "name": "Red chilli Powder",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 8527,
+          "name": "Cooking soda",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "K500",
+          "mapped_food_name": "Baking powder"
+        },
+        {
+          "source_row": 8528,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 779
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 851
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            8521,
+            8522,
+            8523,
+            8524,
+            8525,
+            8526,
+            8527,
+            8528
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        "serving unit - guessed",
+        null
+      ],
+      "flags": [
+        "Serving unit explicitly marked guessed.",
+        "Cooking soda mapped to baking powder. Contains wheat, curd and peanuts."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP148",
+      "name": "Plain dosa",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "dosa",
+      "batch_servings": 2,
+      "units_per_serving": 2,
+      "source_batch_units": 4.0,
+      "source_batch_ingredient_mass_g": 144.5,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 137.6022186279297,
+        "carb_g": 23.14846420288086,
+        "protein_g": 3.7340126037597656,
+        "fat_g": 3.045650005340576,
+        "fibre_g": 1.8891874551773071
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.182556173875e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.764297485525e-06,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.5020370474125e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 7.98702242725e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.549720752375e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 1,
+      "recorded_ingredient_conflicts": [
+        "dairy"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Rice (raw, milled)",
+        "Rice paraboiled sela",
+        "Black gram dehusked",
+        "Fenugreek seeds",
+        "Salt",
+        "Oil/Butter"
+      ],
+      "ingredients": [
+        {
+          "source_row": 5515,
+          "name": "Rice (raw, milled)",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 5516,
+          "name": "Rice paraboiled sela",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 5517,
+          "name": "Black gram dehusked",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 5518,
+          "name": "Fenugreek seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G026",
+          "mapped_food_name": "Fenugreek seeds (Trigonella foenum graecum)"
+        },
+        {
+          "source_row": 5519,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 5520,
+          "name": "Oil/Butter",
+          "amount": 1,
+          "unit": "tbsp",
+          "mapped_food_code": "T501",
+          "mapped_food_name": "Butter, unsalted"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 504
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 569
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5515,
+            5516,
+            5517,
+            5518,
+            5519,
+            5520
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        "serving unit - guessed",
+        null
+      ],
+      "flags": [
+        "Serving unit explicitly marked guessed.",
+        "Oil/Butter ingredient mapped to unsalted butter; dairy exclusion fails for this variant.",
+        "Raw rice ingredient mapped to parboiled rice.",
+        "No water row in listed ingredients; cooked-gram interpretation is unsupported."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC147",
+      "name": "Semolina dosa (Suji/Rava dosa)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "dosa",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 146.83,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 166.69029235839844,
+        "carb_g": 24.11009407043457,
+        "protein_g": 5.359456539154053,
+        "fat_g": 5.224700450897217,
+        "fibre_g": 2.969245672225952
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 2.088928223827e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 2.368927008005e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.685619375075e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.257181165686e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.444744110229e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "dairy",
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Maida",
+        "Semolina",
+        "Green chilli",
+        "Curry leaves",
+        "Ginger",
+        "Onion",
+        "Mustard seeds",
+        "Curds",
+        "Oil",
+        "Baking soda",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1300,
+          "name": "Maida",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "A018",
+          "mapped_food_name": "Wheat flour, refined (Triticum aestivum)"
+        },
+        {
+          "source_row": 1301,
+          "name": "Semolina",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 1302,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 1303,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 1304,
+          "name": "Ginger",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 1305,
+          "name": "Onion",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 1306,
+          "name": "Mustard seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 1307,
+          "name": "Curds",
+          "amount": 61.25,
+          "unit": "g",
+          "mapped_food_code": "L520",
+          "mapped_food_name": "Yogurt, whole milk, plain"
+        },
+        {
+          "source_row": 1308,
+          "name": "Oil",
+          "amount": 2,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1309,
+          "name": "Baking soda",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "K500",
+          "mapped_food_name": "Baking powder"
+        },
+        {
+          "source_row": 1310,
+          "name": "Salt",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 134
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 145
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1300,
+            1301,
+            1302,
+            1303,
+            1304,
+            1305,
+            1306,
+            1307,
+            1308,
+            1309,
+            1310
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Baking soda mapped to baking powder; resolve before using the recipe estimate.",
+        "Contains wheat and curd."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "OSR103",
+      "name": "Moong bean dosa (Pesarattu)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "pesarattu",
+      "batch_servings": 14,
+      "units_per_serving": 1,
+      "source_batch_units": 14.0,
+      "source_batch_ingredient_mass_g": 371.79,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 75.93962097167969,
+        "carb_g": 8.473109245300293,
+        "protein_g": 3.2713518142700195,
+        "fat_g": 3.097903251647949,
+        "fibre_g": 1.6041226387023926
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 2.815464567232143e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.1964394712080716e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 4.9018859798835716e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.1731556497253571e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.5398434189892858e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 1,
+      "recorded_ingredient_conflicts": [
+        "dairy"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Raw rice",
+        "Whole moong dal",
+        "Green chillies",
+        "Green chillies",
+        "Onion",
+        "Cumin seeds",
+        "Cumin seeds",
+        "Ginger",
+        "Oil",
+        "Salt",
+        "Ghee"
+      ],
+      "ingredients": [
+        {
+          "source_row": 9556,
+          "name": "Raw rice",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 9557,
+          "name": "Whole moong dal",
+          "amount": 175,
+          "unit": "g",
+          "mapped_food_code": "B010",
+          "mapped_food_name": "Green gram, dal (Vigna radiata)"
+        },
+        {
+          "source_row": 9558,
+          "name": "Green chillies",
+          "amount": 6.67,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 9559,
+          "name": "Green chillies",
+          "amount": 6.67,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 9560,
+          "name": "Onion",
+          "amount": 120,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 9561,
+          "name": "Cumin seeds",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 9562,
+          "name": "Cumin seeds",
+          "amount": 0.75,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 9563,
+          "name": "Ginger",
+          "amount": 9.45,
+          "unit": "g",
+          "mapped_food_code": "G554",
+          "mapped_food_name": "Ginger, ground"
+        },
+        {
+          "source_row": 9564,
+          "name": "Oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 9565,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 9566,
+          "name": "Ghee",
+          "amount": 2,
+          "unit": "tbsp",
+          "mapped_food_code": "T506",
+          "mapped_food_name": "Ghee, butter"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 885
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 967
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            9556,
+            9557,
+            9558,
+            9559,
+            9560,
+            9561,
+            9562,
+            9563,
+            9564,
+            9565,
+            9566
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        "serving unit - guessed",
+        null
+      ],
+      "flags": [
+        "Exact green-chilli ingredient duplicate requires review.",
+        "Two cumin entries may represent separate steps or duplication; unresolved.",
+        "Contains ghee; not a dairy-free variant.",
+        "Fresh ginger description mapped to ground ginger.",
+        "Whole moong description mapped to green gram dal.",
+        "Serving unit explicitly marked guessed.",
+        "Original recipe page could not be inspected (HTTP 403)."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "OSR151",
+      "name": "Jowar dosa",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "dosa",
+      "batch_servings": 13,
+      "units_per_serving": 1,
+      "source_batch_units": 13.0,
+      "source_batch_ingredient_mass_g": 429.5,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 97.24771881103516,
+        "carb_g": 13.391219139099121,
+        "protein_g": 2.80942702293396,
+        "fat_g": 3.3951423168182373,
+        "fibre_g": 1.837576985359192
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 6.655179541769231e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 9.683462197692308e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.9073486317576924e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.8880568073076924e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 3.4478994714615385e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Jowar",
+        "Rice",
+        "Urad dal",
+        "Methi",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 10205,
+          "name": "Jowar",
+          "amount": 100,
+          "unit": "g",
+          "mapped_food_code": "A005",
+          "mapped_food_name": "Jowar (Sorghum vulgare)"
+        },
+        {
+          "source_row": 10206,
+          "name": "Rice",
+          "amount": 80,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 10207,
+          "name": "Urad dal",
+          "amount": 87.5,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 10208,
+          "name": "Methi",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G026",
+          "mapped_food_name": "Fenugreek seeds (Trigonella foenum graecum)"
+        },
+        {
+          "source_row": 10209,
+          "name": "Oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 10210,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 10211,
+          "name": "Water",
+          "amount": 0.5,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 928
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 1010
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            10205,
+            10206,
+            10207,
+            10208,
+            10209,
+            10210,
+            10211
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Original web recipe and 13-dosa yield not independently inspected.",
+        "Rice maps to parboiled rice; use this mapped variant only after review."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP153",
+      "name": "Appam",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "appam",
+      "batch_servings": 2,
+      "units_per_serving": 3,
+      "source_batch_units": 6.0,
+      "source_batch_ingredient_mass_g": 917.34,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 409.2830810546875,
+        "carb_g": 20.302833557128906,
+        "protein_g": 4.76966667175293,
+        "fat_g": 34.5984992980957,
+        "fibre_g": 9.468667030334473
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 3.176574703209e-05,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 8.08715815168e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 5.919933347714e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 9.904861421812e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 7.5488090542345e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "dairy",
+        "coconut",
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Raw rice",
+        "Semolina",
+        "Grated fresh coconut",
+        "Milk/coconut milk",
+        "Sugar",
+        "Salt",
+        "Water",
+        "Water",
+        "Water",
+        "Yeast"
+      ],
+      "ingredients": [
+        {
+          "source_row": 5574,
+          "name": "Raw rice",
+          "amount": 100,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 5575,
+          "name": "Semolina",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 5576,
+          "name": "Grated fresh coconut",
+          "amount": 500,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 5577,
+          "name": "Milk/coconut milk",
+          "amount": 3,
+          "unit": "tbsp",
+          "mapped_food_code": "H501",
+          "mapped_food_name": "Coconut milk"
+        },
+        {
+          "source_row": 5578,
+          "name": "Sugar",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "I502",
+          "mapped_food_name": "Sugar, white"
+        },
+        {
+          "source_row": 5579,
+          "name": "Salt",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 5580,
+          "name": "Water",
+          "amount": 2,
+          "unit": "tbsp",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        },
+        {
+          "source_row": 5581,
+          "name": "Water",
+          "amount": 100,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        },
+        {
+          "source_row": 5582,
+          "name": "Water",
+          "amount": 150,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        },
+        {
+          "source_row": 5583,
+          "name": "Yeast",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G534",
+          "mapped_food_name": "Yeast extract"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 508
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 573
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5574,
+            5575,
+            5576,
+            5577,
+            5578,
+            5579,
+            5580,
+            5581,
+            5582,
+            5583
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "500 g grated coconut and milk/coconut-milk alternative require original-method review, including extraction/discard.",
+        "Raw rice mapped to parboiled rice; yeast mapped to yeast extract. Contains wheat."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP039",
+      "name": "Semolina upma (Suji/Rava upma)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 212.51,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 157.143310546875,
+        "carb_g": 17.33301544189453,
+        "protein_g": 3.5073366165161133,
+        "fat_g": 7.961974620819092,
+        "fibre_g": 3.445237398147583
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 3.02047728164e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 3.5467147748635e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 4.6598911265965e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.46374511515625e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.834630970552e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Coarse semolina",
+        "Black gram dal",
+        "Green chilli",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Ginger",
+        "Onion",
+        "Asafoetida",
+        "Whole red chilli",
+        "Mustard seeds",
+        "Red chilli powder",
+        "Lemon",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 4803,
+          "name": "Coarse semolina",
+          "amount": 40,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 4804,
+          "name": "Black gram dal",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 4805,
+          "name": "Green chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4806,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4807,
+          "name": "Coriander leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G009",
+          "mapped_food_name": "Coriander leaves (Coriandrum sativum)"
+        },
+        {
+          "source_row": 4808,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 4809,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 4810,
+          "name": "Onion",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 4811,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 4812,
+          "name": "Whole red chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 4813,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 4814,
+          "name": "Red chilli powder",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 4815,
+          "name": "Lemon",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 4816,
+          "name": "Oil",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 4817,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 4818,
+          "name": "Water",
+          "amount": 100,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 448
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 510
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            4803,
+            4804,
+            4805,
+            4806,
+            4807,
+            4808,
+            4809,
+            4810,
+            4811,
+            4812,
+            4813,
+            4814,
+            4815,
+            4816,
+            4817,
+            4818
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Green chilli appears twice at different amounts; preparation steps not verified.",
+        "Lemon mapped to lemon flesh. Contains wheat."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP040",
+      "name": "Vermicelli upma (Semiya/Seviyan upma)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 212.51,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 158.4339141845703,
+        "carb_g": 17.93101692199707,
+        "protein_g": 3.3053364753723145,
+        "fat_g": 7.911974906921387,
+        "fibre_g": 3.4112374782562256
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.416778565235e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.3018608092129e-06,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.450777052632e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 9.7036365669e-09,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 5.9604646295e-09,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Vermicelli",
+        "Black gram dal",
+        "Green chilli",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Ginger",
+        "Onion",
+        "Asafoetida",
+        "Whole red chilli",
+        "Mustard seeds",
+        "Red chilli powder",
+        "Lemon",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 4819,
+          "name": "Vermicelli",
+          "amount": 40,
+          "unit": "g",
+          "mapped_food_code": "A024",
+          "mapped_food_name": "Wheat, vermicelli, roasted (Triticum aestivum)"
+        },
+        {
+          "source_row": 4820,
+          "name": "Black gram dal",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 4821,
+          "name": "Green chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4822,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4823,
+          "name": "Coriander leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G009",
+          "mapped_food_name": "Coriander leaves (Coriandrum sativum)"
+        },
+        {
+          "source_row": 4824,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 4825,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 4826,
+          "name": "Onion",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 4827,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 4828,
+          "name": "Whole red chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 4829,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 4830,
+          "name": "Red chilli powder",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 4831,
+          "name": "Lemon",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 4832,
+          "name": "Oil",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 4833,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 4834,
+          "name": "Water",
+          "amount": 100,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 449
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 511
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            4819,
+            4820,
+            4821,
+            4822,
+            4823,
+            4824,
+            4825,
+            4826,
+            4827,
+            4828,
+            4829,
+            4830,
+            4831,
+            4832,
+            4833,
+            4834
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Green chilli appears twice at different amounts; preparation steps not verified.",
+        "Lemon mapped to lemon flesh. Wheat vermicelli variant only."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP041",
+      "name": "Rice upma",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 212.51,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 160.7283172607422,
+        "carb_g": 19.079015731811523,
+        "protein_g": 2.7933366298675537,
+        "fat_g": 7.923974990844727,
+        "fibre_g": 2.249237537384033
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 5.983734140703e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 3.290176383242e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.472115514976e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.7949810063525e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.3249130498635e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Rice",
+        "Black gram dal",
+        "Green chilli",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Ginger",
+        "Onion",
+        "Asafoetida",
+        "Whole red chilli",
+        "Mustard seeds",
+        "Red chilli powder",
+        "Lemon",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 4835,
+          "name": "Rice",
+          "amount": 40,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 4836,
+          "name": "Black gram dal",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 4837,
+          "name": "Green chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4838,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4839,
+          "name": "Coriander leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G009",
+          "mapped_food_name": "Coriander leaves (Coriandrum sativum)"
+        },
+        {
+          "source_row": 4840,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 4841,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 4842,
+          "name": "Onion",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 4843,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 4844,
+          "name": "Whole red chilli",
+          "amount": 1.67,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 4845,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 4846,
+          "name": "Red chilli powder",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 4847,
+          "name": "Lemon",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 4848,
+          "name": "Oil",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 4849,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 4850,
+          "name": "Water",
+          "amount": 100,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 450
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 512
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            4835,
+            4836,
+            4837,
+            4838,
+            4839,
+            4840,
+            4841,
+            4842,
+            4843,
+            4844,
+            4845,
+            4846,
+            4847,
+            4848,
+            4849,
+            4850
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Green chilli appears twice at different amounts; preparation steps not verified.",
+        "Lemon mapped to lemon flesh."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP043",
+      "name": "Vegetable upma",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "plate",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 235.66,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 345.1669006347656,
+        "carb_g": 38.779205322265625,
+        "protein_g": 11.140364646911621,
+        "fat_g": 15.62789535522461,
+        "fibre_g": 9.869686126708984
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.0821533189908e-05,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.50134274398e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 8.34465022604e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.781318658669e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.194953913738e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "peanut",
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Semolina/Vermicelli",
+        "Blackgram",
+        "Peas (shelled)",
+        "Carrot",
+        "Green chilli",
+        "Curry leaves",
+        "Ginger",
+        "Onion",
+        "Asafoetida",
+        "Red chilli",
+        "Ground nuts",
+        "Mustard seeds",
+        "Red chilli powder",
+        "Lemon",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 4867,
+          "name": "Semolina/Vermicelli",
+          "amount": 40,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 4868,
+          "name": "Blackgram",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 4869,
+          "name": "Peas (shelled)",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "D061",
+          "mapped_food_name": "Peas, fresh (Pisum sativum)"
+        },
+        {
+          "source_row": 4870,
+          "name": "Carrot",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "F002",
+          "mapped_food_name": "Carrot, orange (Daucus carota)"
+        },
+        {
+          "source_row": 4871,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 4872,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 4873,
+          "name": "Ginger",
+          "amount": 3,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 4874,
+          "name": "Onion",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 4875,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 4876,
+          "name": "Red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 4877,
+          "name": "Ground nuts",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "H012",
+          "mapped_food_name": "Ground nut (Arachis hypogea)"
+        },
+        {
+          "source_row": 4878,
+          "name": "Mustard seeds",
+          "amount": 2,
+          "unit": "g",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 4879,
+          "name": "Red chilli powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 4880,
+          "name": "Lemon",
+          "amount": 4,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 4881,
+          "name": "Oil",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 4882,
+          "name": "Salt",
+          "amount": 2,
+          "unit": "g",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 4883,
+          "name": "Water",
+          "amount": 100,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 452
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 514
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            4867,
+            4868,
+            4869,
+            4870,
+            4871,
+            4872,
+            4873,
+            4874,
+            4875,
+            4876,
+            4877,
+            4878,
+            4879,
+            4880,
+            4881,
+            4882,
+            4883
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Semolina/vermicelli alternative mapped to semolina; not interchangeable nutrition.",
+        "Lemon mapped to lemon flesh. Contains wheat and peanuts."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP578",
+      "name": "Sprouts upma ",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "plate",
+      "batch_servings": 1.5,
+      "units_per_serving": 1,
+      "source_batch_units": 1.5,
+      "source_batch_ingredient_mass_g": 143.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 301.4875793457031,
+        "carb_g": 42.85746765136719,
+        "protein_g": 9.058483123779297,
+        "fat_g": 9.950949668884277,
+        "fibre_g": 6.82990026473999
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.4851887972e-05,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.3987223285866666e-06,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 6.357828793333333e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 6.802876789333334e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.1298726348e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "peanut",
+        "wheat"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Semolina",
+        "Curry Leaves",
+        "Peanuts",
+        "Mustard Seeds",
+        "Green gram sprouts",
+        "Red chilli Powder",
+        "Oil",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 8513,
+          "name": "Semolina",
+          "amount": 90,
+          "unit": "g",
+          "mapped_food_code": "A022",
+          "mapped_food_name": "Wheat, semolina (Triticum aestivum)"
+        },
+        {
+          "source_row": 8514,
+          "name": "Curry Leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 8515,
+          "name": "Peanuts",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "H012",
+          "mapped_food_name": "Ground nut (Arachis hypogea)"
+        },
+        {
+          "source_row": 8516,
+          "name": "Mustard Seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 8517,
+          "name": "Green gram sprouts",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "B501",
+          "mapped_food_name": "Beansprouts, mung, boiled in unsalted water"
+        },
+        {
+          "source_row": 8518,
+          "name": "Red chilli Powder",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 8519,
+          "name": "Oil",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 8520,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 778
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 850
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            8513,
+            8514,
+            8515,
+            8516,
+            8517,
+            8518,
+            8519,
+            8520
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Sprouts mapped to boiled mung sprouts; cooking-state correspondence needs review.",
+        "No water row recorded. Contains wheat and peanuts."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC167",
+      "name": "Sambar",
+      "role": "broth_or_dal_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 514.5,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 249.32276916503906,
+        "carb_g": 27.18551254272461,
+        "protein_g": 8.618037223815918,
+        "fat_g": 11.274487495422363,
+        "fibre_g": 9.05931282043457
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 8.0108642185e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 2.5987625273e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 6.771087646815e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 4.184246051175e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.79817390254e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "coconut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Channa dal",
+        "Urad dal",
+        "Arhar dal",
+        "Brinjal",
+        "Drumsticks",
+        "Lady's finger",
+        "Tomato",
+        "Tamarind",
+        "Curry leaves",
+        "Onion",
+        "Asafoetida",
+        "Red chilli (whole)",
+        "Coriander seed",
+        "Fenugreek seeds",
+        "Turmeric powder",
+        "Coconut (fresh)",
+        "Mustard seeds",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1510,
+          "name": "Channa dal",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "B001",
+          "mapped_food_name": "Bengal gram, dal (Cicer arietinum)"
+        },
+        {
+          "source_row": 1511,
+          "name": "Urad dal",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 1512,
+          "name": "Arhar dal",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "B021",
+          "mapped_food_name": "Red gram, dal (Cajanus cajan)"
+        },
+        {
+          "source_row": 1513,
+          "name": "Brinjal",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "D031",
+          "mapped_food_name": "Brinjal - all varieties (Solanum melongena)"
+        },
+        {
+          "source_row": 1514,
+          "name": "Drumsticks",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "D046",
+          "mapped_food_name": "Drumstick (Moringa oleifera)"
+        },
+        {
+          "source_row": 1515,
+          "name": "Lady's finger",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "D056",
+          "mapped_food_name": "Ladies finger (Abelmoschus esculentus)"
+        },
+        {
+          "source_row": 1516,
+          "name": "Tomato",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "D075",
+          "mapped_food_name": "Tomato, ripe, hybrid (Solanum lycopersicum)"
+        },
+        {
+          "source_row": 1517,
+          "name": "Tamarind",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "E064",
+          "mapped_food_name": "Tamarind, pulp (Tamarindus indica)"
+        },
+        {
+          "source_row": 1518,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 1519,
+          "name": "Onion",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 1520,
+          "name": "Asafoetida",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 1521,
+          "name": "Red chilli (whole)",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 1522,
+          "name": "Coriander seed",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "G024",
+          "mapped_food_name": "Coriander seeds (Coriandrum sativum)"
+        },
+        {
+          "source_row": 1523,
+          "name": "Fenugreek seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G026",
+          "mapped_food_name": "Fenugreek seeds (Trigonella foenum graecum)"
+        },
+        {
+          "source_row": 1524,
+          "name": "Turmeric powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 1525,
+          "name": "Coconut (fresh)",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 1526,
+          "name": "Mustard seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 1527,
+          "name": "Oil",
+          "amount": 2,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1528,
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 1529,
+          "name": "Water",
+          "amount": 1,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 153
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 164
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1510,
+            1511,
+            1512,
+            1513,
+            1514,
+            1515,
+            1516,
+            1517,
+            1518,
+            1519,
+            1520,
+            1521,
+            1522,
+            1523,
+            1524,
+            1525,
+            1526,
+            1527,
+            1528,
+            1529
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "This is a coconut-containing sambar variant.",
+        "Bowl weight is not physically measured; retain source-defined unit only."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP176",
+      "name": "Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru)",
+      "role": "broth_or_dal_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "curry bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 389.87,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 104.25333404541016,
+        "carb_g": 13.137665748596191,
+        "protein_g": 4.411891937255859,
+        "fat_g": 3.437947988510132,
+        "fibre_g": 6.2208170890808105
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 6.50405838979e-08,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.46558005461e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 2.31480598977e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.730322835282e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.1039247492596e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 1,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Red gram dal",
+        "Tomato",
+        "Tamarind",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Garlic",
+        "Ginger",
+        "Asafoetida",
+        "Red chilli whole",
+        "Whole red chilli",
+        "Coriander seeds",
+        "Cumin seeds",
+        "Pepper corns",
+        "Mustard seeds",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 5803,
+          "name": "Red gram dal",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "B021",
+          "mapped_food_name": "Red gram, dal (Cajanus cajan)"
+        },
+        {
+          "source_row": 5804,
+          "name": "Tomato",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "D075",
+          "mapped_food_name": "Tomato, ripe, hybrid (Solanum lycopersicum)"
+        },
+        {
+          "source_row": 5805,
+          "name": "Tamarind",
+          "amount": 3,
+          "unit": "g",
+          "mapped_food_code": "E064",
+          "mapped_food_name": "Tamarind, pulp (Tamarindus indica)"
+        },
+        {
+          "source_row": 5806,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 5807,
+          "name": "Coriander leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G009",
+          "mapped_food_name": "Coriander leaves (Coriandrum sativum)"
+        },
+        {
+          "source_row": 5808,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 5809,
+          "name": "Garlic",
+          "amount": 0.63,
+          "unit": "g",
+          "mapped_food_code": "G012",
+          "mapped_food_name": "Garlic, small clove (Allium sativum)"
+        },
+        {
+          "source_row": 5810,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 5811,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 5812,
+          "name": "Red chilli whole",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 5813,
+          "name": "Whole red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 5814,
+          "name": "Coriander seeds",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "G024",
+          "mapped_food_name": "Coriander seeds (Coriandrum sativum)"
+        },
+        {
+          "source_row": 5815,
+          "name": "Cumin seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 5816,
+          "name": "Pepper corns",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G031",
+          "mapped_food_name": "Pepper, black (Piper nigrum)"
+        },
+        {
+          "source_row": 5817,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 5818,
+          "name": "Oil",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 5819,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 5820,
+          "name": "Water",
+          "amount": 1.25,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 521
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 592
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5803,
+            5804,
+            5805,
+            5806,
+            5807,
+            5808,
+            5809,
+            5810,
+            5811,
+            5812,
+            5813,
+            5814,
+            5815,
+            5816,
+            5817,
+            5818,
+            5819,
+            5820
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Two similar red-chilli ingredient entries require original-manual review; do not automatically deduplicate.",
+        "Curry-bowl weight is not physically measured."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP177",
+      "name": "Rasam with lemon (Nimmakaya rasam/Nimmakaya charu/Elumichai rasam/Nimbe hannina saaru)",
+      "role": "broth_or_dal_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "curry bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 394.37,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 96.2741470336914,
+        "carb_g": 11.222166061401367,
+        "protein_g": 4.361792087554932,
+        "fat_g": 3.4484479427337646,
+        "fibre_g": 6.061517238616943
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 5.983352652418e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.032114034142e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 7.791519136496e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 4.522800452249e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.6835203141309e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 1,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Red gram dal",
+        "Tomato",
+        "Green chilli",
+        "Coriander leaves",
+        "Curry leaves",
+        "Garlic",
+        "Ginger",
+        "Asafoetida",
+        "Red chilli whole",
+        "Whole red chilli",
+        "Coriander seeds",
+        "Cumin seeds",
+        "Pepper corns",
+        "Mustard seeds",
+        "Lemon juice",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 5821,
+          "name": "Red gram dal",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "B021",
+          "mapped_food_name": "Red gram, dal (Cajanus cajan)"
+        },
+        {
+          "source_row": 5822,
+          "name": "Tomato",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "D075",
+          "mapped_food_name": "Tomato, ripe, hybrid (Solanum lycopersicum)"
+        },
+        {
+          "source_row": 5823,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 5824,
+          "name": "Coriander leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G009",
+          "mapped_food_name": "Coriander leaves (Coriandrum sativum)"
+        },
+        {
+          "source_row": 5825,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 5826,
+          "name": "Garlic",
+          "amount": 0.63,
+          "unit": "g",
+          "mapped_food_code": "G012",
+          "mapped_food_name": "Garlic, small clove (Allium sativum)"
+        },
+        {
+          "source_row": 5827,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 5828,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 5829,
+          "name": "Red chilli whole",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 5830,
+          "name": "Whole red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 5831,
+          "name": "Coriander seeds",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "G024",
+          "mapped_food_name": "Coriander seeds (Coriandrum sativum)"
+        },
+        {
+          "source_row": 5832,
+          "name": "Cumin seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 5833,
+          "name": "Pepper corns",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G031",
+          "mapped_food_name": "Pepper, black (Piper nigrum)"
+        },
+        {
+          "source_row": 5834,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 5835,
+          "name": "Lemon juice",
+          "amount": 7.5,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 5836,
+          "name": "Oil",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 5837,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 5838,
+          "name": "Water",
+          "amount": 1.25,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 522
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 593
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5821,
+            5822,
+            5823,
+            5824,
+            5825,
+            5826,
+            5827,
+            5828,
+            5829,
+            5830,
+            5831,
+            5832,
+            5833,
+            5834,
+            5835,
+            5836,
+            5837,
+            5838
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Two equivalent red-chilli mappings at the same quantity need original-method review.",
+        "Lemon juice mapped to lemon flesh."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC113",
+      "name": "Boiled rice (Uble chawal)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "plate",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 300.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 351.5690002441406,
+        "carb_g": 77.16000366210938,
+        "protein_g": 7.809999942779541,
+        "fat_g": 0.550000011920929,
+        "fibre_g": 3.740000009536743
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 4e-14,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 5e-15,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 2.384185791e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 4e-17,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 0.0,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Rice",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 875,
+          "name": "Rice",
+          "amount": 100,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 876,
+          "name": "Water",
+          "amount": 200,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 104
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 112
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            875,
+            876
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "One source plate represents the full batch made with 100 g uncooked rice; it is not a measured cooked plate."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC126",
+      "name": "Curd rice (Dahi bhaat/Dahi chawal/ Perugu annam/Daddojanam/Thayir saadam)",
+      "role": "staple",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "plate",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 216.16,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 423.10516357421875,
+        "carb_g": 71.18245697021484,
+        "protein_g": 12.436190605163574,
+        "fat_g": 9.33082103729248,
+        "fibre_g": 4.612436294555664
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 5.37109385808e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 3.546142573024e-06,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.861572254656e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 5.87463375232e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 2.3536682125696e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 1,
+      "recorded_ingredient_conflicts": [
+        "dairy"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Rice",
+        "Green chilli",
+        "Curry leaves",
+        "Ginger (chopped)",
+        "Asafoetida",
+        "Dry, whole red chilli",
+        "Mustard seeds",
+        "Milk",
+        "Curds",
+        "Oil",
+        "Salt",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1034,
+          "name": "Rice",
+          "amount": 80,
+          "unit": "g",
+          "mapped_food_code": "A014",
+          "mapped_food_name": "Rice, parboiled, milled (Oryza sativa )"
+        },
+        {
+          "source_row": 1035,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 1036,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 1037,
+          "name": "Ginger (chopped)",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 1038,
+          "name": "Asafoetida",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 1039,
+          "name": "Dry, whole red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 1040,
+          "name": "Mustard seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 1041,
+          "name": "Milk",
+          "amount": 0.25,
+          "unit": "C",
+          "mapped_food_code": "L002",
+          "mapped_food_name": "Milk, whole, Cow"
+        },
+        {
+          "source_row": 1042,
+          "name": "Curds",
+          "amount": 61.25,
+          "unit": "g",
+          "mapped_food_code": "L520",
+          "mapped_food_name": "Yogurt, whole milk, plain"
+        },
+        {
+          "source_row": 1043,
+          "name": "Oil",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1044,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 1045,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 117
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 125
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Exact salt row repeats; original recipe review required.",
+        "Milk and curd are recorded; water/cooking method is not established here."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC385",
+      "name": "Peanut chutney (Mungfali ki chutney)",
+      "role": "accompaniment",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "tablespoon",
+      "batch_servings": 2,
+      "units_per_serving": 1,
+      "source_batch_units": 2.0,
+      "source_batch_ingredient_mass_g": 42.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 54.25701904296875,
+        "carb_g": 2.0717434883117676,
+        "protein_g": 2.4769809246063232,
+        "fat_g": 4.00346040725708,
+        "fibre_g": 1.2023764848709106
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 6.103515625e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 9.53674314e-09,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.3351440428e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.4795532237e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 3.337860101e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "peanut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Green chilli",
+        "Ginger",
+        "Peanuts",
+        "Lemon juice",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 3811,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 3812,
+          "name": "Ginger",
+          "amount": 3.17,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 3813,
+          "name": "Peanuts",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "H012",
+          "mapped_food_name": "Ground nut (Arachis hypogea)"
+        },
+        {
+          "source_row": 3814,
+          "name": "Lemon juice",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 3815,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 360
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 374
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            3811,
+            3812,
+            3813,
+            3814,
+            3815
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Lemon juice mapped to lemon flesh; nutrient mapping needs review.",
+        "Contains peanuts."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC386",
+      "name": "Coconut chutney (Nariyal ki chutney)",
+      "role": "accompaniment",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "tablespoon",
+      "batch_servings": 4,
+      "units_per_serving": 1,
+      "source_batch_units": 4.0,
+      "source_batch_ingredient_mass_g": 101.33,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 67.36534881591797,
+        "carb_g": 2.1003408432006836,
+        "protein_g": 0.909453272819519,
+        "fat_g": 6.332900524139404,
+        "fibre_g": 1.7060102224349976
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.7845153884425e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.71661375624e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 5.6076049774385e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.0241737340785e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 8.73684883614e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "coconut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Channa dal",
+        "Washed urad dal",
+        "Green chilli",
+        "Hing",
+        "Fresh coconut",
+        "Mustard seeds",
+        "Lemon",
+        "Oil",
+        "Salt",
+        "Roasted channas"
+      ],
+      "ingredients": [
+        {
+          "source_row": 3816,
+          "name": "Channa dal",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "B001",
+          "mapped_food_name": "Bengal gram, dal (Cicer arietinum)"
+        },
+        {
+          "source_row": 3817,
+          "name": "Washed urad dal",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 3818,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 3819,
+          "name": "Hing",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 3820,
+          "name": "Fresh coconut",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 3821,
+          "name": "Mustard seeds",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 3822,
+          "name": "Lemon",
+          "amount": 35,
+          "unit": "g",
+          "mapped_food_code": "E520",
+          "mapped_food_name": "Lemons, flesh only, raw, weighed with peel and pips"
+        },
+        {
+          "source_row": 3823,
+          "name": "Oil",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 3824,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 3825,
+          "name": "Roasted channas",
+          "amount": 0.75,
+          "unit": "tbsp",
+          "mapped_food_code": "B511",
+          "mapped_food_name": "ROASTED CHICKPEAS"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 361
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 375
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            3816,
+            3817,
+            3818,
+            3819,
+            3820,
+            3821,
+            3822,
+            3823,
+            3824,
+            3825
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Lemon mapped to lemon flesh; original edible portion needs review.",
+        "Contains coconut."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP448",
+      "name": "Gun powder chutney",
+      "role": "accompaniment",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "tablespoon",
+      "batch_servings": 8,
+      "units_per_serving": 1,
+      "source_batch_units": 8.0,
+      "source_batch_ingredient_mass_g": 111.33,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 43.465797424316406,
+        "carb_g": 6.630995750427246,
+        "protein_g": 2.9993720054626465,
+        "fat_g": 0.37182751297950745,
+        "fibre_g": 1.9413806200027466
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 7.24029541265625e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 9.1838836750125e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 2.06708908082825e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.079904080178e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 6.800889966755e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Bengal gram dehusked",
+        "Black gram dehusked",
+        "Curry leaves",
+        "Asafoetida powder",
+        "Whole red chilli",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 7742,
+          "name": "Bengal gram dehusked",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "B001",
+          "mapped_food_name": "Bengal gram, dal (Cicer arietinum)"
+        },
+        {
+          "source_row": 7743,
+          "name": "Black gram dehusked",
+          "amount": 80,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 7744,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 7745,
+          "name": "Asafoetida powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G019",
+          "mapped_food_name": "Asafoetida (Ferula assa-foetida)"
+        },
+        {
+          "source_row": 7746,
+          "name": "Whole red chilli",
+          "amount": 8.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 7747,
+          "name": "Salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 685
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 757
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            7742,
+            7743,
+            7744,
+            7745,
+            7746,
+            7747
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Dry chutney/podi source tablespoon; added oil and accompaniments are excluded."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC179",
+      "name": "Beans with coconut (Nariyal aur sem/phali; Beans thoran)",
+      "role": "vegetable_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 149.54,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 196.84153747558594,
+        "carb_g": 6.570097923278809,
+        "protein_g": 3.916139841079712,
+        "fat_g": 17.03790283203125,
+        "fibre_g": 8.351897239685059
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 2.627563470324e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 2.253532401166e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.83582304932e-08,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.080368046198e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.759788511872e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "coconut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Beans",
+        "Green chilli",
+        "Curry leaves",
+        "Garlic",
+        "Onion",
+        "Dry red chilli",
+        "Cumin seeds",
+        "Turmeric powder",
+        "Fresh coconut grated",
+        "Mustard seeds",
+        "Oil",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1641,
+          "name": "Beans",
+          "amount": 100,
+          "unit": "g",
+          "mapped_food_code": "D050",
+          "mapped_food_name": "French beans, hybrid (Phaseolus vulgaris)"
+        },
+        {
+          "source_row": 1642,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 1643,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 1644,
+          "name": "Garlic",
+          "amount": 0.63,
+          "unit": "g",
+          "mapped_food_code": "G012",
+          "mapped_food_name": "Garlic, small clove (Allium sativum)"
+        },
+        {
+          "source_row": 1645,
+          "name": "Onion",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 1646,
+          "name": "Dry red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 1647,
+          "name": "Cumin seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 1648,
+          "name": "Turmeric powder",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 1649,
+          "name": "Fresh coconut grated",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 1650,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 1651,
+          "name": "Oil",
+          "amount": 2,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1652,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 164
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 175
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1641,
+            1642,
+            1643,
+            1644,
+            1645,
+            1646,
+            1647,
+            1648,
+            1649,
+            1650,
+            1651,
+            1652
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Contains coconut; source bowl has no measured cooked weight."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC181",
+      "name": "Carrot and cabbage with coconut (Nariyal ke saath pattagobhi aur gajar)",
+      "role": "vegetable_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 199.54,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 212.73504638671875,
+        "carb_g": 9.96509838104248,
+        "protein_g": 3.6311399936676025,
+        "fat_g": 17.202903747558594,
+        "fibre_g": 9.021897315979004
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.08642578125e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 4.551887509702e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.31130222568e-09,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.983093256736e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 4.691123957416e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "coconut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Cabbage",
+        "Carrot",
+        "Green chilli",
+        "Curry leaves",
+        "Garlic",
+        "Onion",
+        "Dry red chilli",
+        "Cumin seeds",
+        "Turmeric powder",
+        "Fresh coconut grated",
+        "Mustard seeds",
+        "Oil",
+        "Salt"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1665,
+          "name": "Cabbage",
+          "amount": 100,
+          "unit": "g",
+          "mapped_food_code": "C015",
+          "mapped_food_name": "Cabbage, green (Brassica oleracea var. capitata f. alba)"
+        },
+        {
+          "source_row": 1666,
+          "name": "Carrot",
+          "amount": 50,
+          "unit": "g",
+          "mapped_food_code": "F002",
+          "mapped_food_name": "Carrot, orange (Daucus carota)"
+        },
+        {
+          "source_row": 1667,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 1668,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 1669,
+          "name": "Garlic",
+          "amount": 0.63,
+          "unit": "g",
+          "mapped_food_code": "G012",
+          "mapped_food_name": "Garlic, small clove (Allium sativum)"
+        },
+        {
+          "source_row": 1670,
+          "name": "Onion",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 1671,
+          "name": "Dry red chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G022",
+          "mapped_food_name": "Chillies, red (Capsicum annum)"
+        },
+        {
+          "source_row": 1672,
+          "name": "Cumin seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 1673,
+          "name": "Turmeric powder",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 1674,
+          "name": "Fresh coconut grated",
+          "amount": 20,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 1675,
+          "name": "Mustard seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 1676,
+          "name": "Oil",
+          "amount": 2,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1677,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 166
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 177
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1665,
+            1666,
+            1667,
+            1668,
+            1669,
+            1670,
+            1671,
+            1672,
+            1673,
+            1674,
+            1675,
+            1676,
+            1677
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Contains coconut; source bowl has no measured cooked weight."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP272",
+      "name": "Beans foogath",
+      "role": "vegetable_side",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "small bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 181.17,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 190.34552001953125,
+        "carb_g": 5.9043378829956055,
+        "protein_g": 3.6693379878997803,
+        "fat_g": 16.707124710083008,
+        "fibre_g": 7.5124406814575195
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.493835453748e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.2593269352968e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 7.62939454998e-09,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 1.4401435847345e-06,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 9.2935561961e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "coconut"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "French beans",
+        "Green chilli",
+        "Curry leaves",
+        "Onion",
+        "Fresh coconut",
+        "Mustard seed",
+        "Oil",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 6678,
+          "name": "French beans",
+          "amount": 120,
+          "unit": "g",
+          "mapped_food_code": "D050",
+          "mapped_food_name": "French beans, hybrid (Phaseolus vulgaris)"
+        },
+        {
+          "source_row": 6679,
+          "name": "Green chilli",
+          "amount": 3.33,
+          "unit": "g",
+          "mapped_food_code": "G008",
+          "mapped_food_name": "Chillies, green - all varieties (Capsicum annum)"
+        },
+        {
+          "source_row": 6680,
+          "name": "Curry leaves",
+          "amount": 1,
+          "unit": "sprig",
+          "mapped_food_code": "G010",
+          "mapped_food_name": "Curry leaves (Murraya koenigii)"
+        },
+        {
+          "source_row": 6681,
+          "name": "Onion",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 6682,
+          "name": "Fresh coconut",
+          "amount": 15,
+          "unit": "g",
+          "mapped_food_code": "H007",
+          "mapped_food_name": "Coconut, kernel, fresh (Cocos nucifera)"
+        },
+        {
+          "source_row": 6683,
+          "name": "Mustard seed",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "H013",
+          "mapped_food_name": "Mustard seeds (Brassica nigra)"
+        },
+        {
+          "source_row": 6684,
+          "name": "Oil",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 6685,
+          "name": "Salt",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 6686,
+          "name": "Water",
+          "amount": 1,
+          "unit": "tbsp",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 574
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 645
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            6678,
+            6679,
+            6680,
+            6681,
+            6682,
+            6683,
+            6684,
+            6685,
+            6686
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Contains coconut; source small bowl has no measured cooked weight."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC151",
+      "name": "Washed moong dal (Dhuli moong ki dal)",
+      "role": "pulse_dish",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 277.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 138.50746154785156,
+        "carb_g": 16.362199783325195,
+        "protein_g": 7.417349815368652,
+        "fat_g": 4.656350135803223,
+        "fibre_g": 3.243650197982788
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 1.4495849619e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 1.9550323444e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.5974044845e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 3.576278637e-08,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 3.4e-17,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Washed moong",
+        "Cumin seeds",
+        "Turmeric powder",
+        "Garam masala",
+        "Red chilli powder",
+        "Fat",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1344,
+          "name": "Washed moong",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "B010",
+          "mapped_food_name": "Green gram, dal (Vigna radiata)"
+        },
+        {
+          "source_row": 1345,
+          "name": "Cumin seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 1346,
+          "name": "Turmeric powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 1347,
+          "name": "Garam masala",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G523",
+          "mapped_food_name": "Garam masala"
+        },
+        {
+          "source_row": 1348,
+          "name": "Red chilli powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 1349,
+          "name": "Fat",
+          "amount": 1,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1350,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 1351,
+          "name": "Water",
+          "amount": 1,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 138
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 149
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1344,
+            1345,
+            1346,
+            1347,
+            1348,
+            1349,
+            1350,
+            1351
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Generic fat mapped to sunflower oil; benchmark represents this oil variant only."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "ASC152",
+      "name": "Washed urad dal (Dhuli urad ki dal)",
+      "role": "pulse_dish",
+      "validation_level": "source_consistency_only",
+      "use_status": "restricted_source_unit_benchmark",
+      "reference_day_candidate": true,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 296.0,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 181.51795959472656,
+        "carb_g": 17.28969955444336,
+        "protein_g": 7.432350158691406,
+        "fat_g": 8.820850372314453,
+        "fibre_g": 4.5246500968933105
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 3.051757856e-07,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 8.3923339772e-07,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.76e-16,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.098083496e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 1.62124633652e-07,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Washed urad dal",
+        "Ginger",
+        "Onion",
+        "Cumin seeds",
+        "Turmeric powder",
+        "Garam masala",
+        "Red chilli powder",
+        "Fat",
+        "Salt",
+        "Water"
+      ],
+      "ingredients": [
+        {
+          "source_row": 1352,
+          "name": "Washed urad dal",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "B003",
+          "mapped_food_name": "Black gram, dal (Phaseolus mungo)"
+        },
+        {
+          "source_row": 1353,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 1354,
+          "name": "Onion",
+          "amount": 10,
+          "unit": "g",
+          "mapped_food_code": "G017",
+          "mapped_food_name": "Onion, big (Allium cepa)"
+        },
+        {
+          "source_row": 1355,
+          "name": "Cumin seeds",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 1356,
+          "name": "Turmeric powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 1357,
+          "name": "Garam masala",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G523",
+          "mapped_food_name": "Garam masala"
+        },
+        {
+          "source_row": 1358,
+          "name": "Red chilli powder",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 1359,
+          "name": "Fat",
+          "amount": 2,
+          "unit": "tsp",
+          "mapped_food_code": "T508",
+          "mapped_food_name": "Oil, sunflower"
+        },
+        {
+          "source_row": 1360,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 1361,
+          "name": "Water",
+          "amount": 1,
+          "unit": "C",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 139
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 150
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            1352,
+            1353,
+            1354,
+            1355,
+            1356,
+            1357,
+            1358,
+            1359,
+            1360,
+            1361
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Generic fat mapped to sunflower oil; benchmark represents this oil variant only."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    },
+    {
+      "recipe_id": "BFP178",
+      "name": "Green gram whole with baghar (Sabut moong dal with tadka)",
+      "role": "pulse_dish",
+      "validation_level": "source_consistency_only",
+      "use_status": "hold_for_recipe_review",
+      "reference_day_candidate": false,
+      "personalized_planner_ready": false,
+      "source_unit": "bowl",
+      "batch_servings": 1,
+      "units_per_serving": 1,
+      "source_batch_units": 1.0,
+      "source_batch_ingredient_mass_g": 225.72,
+      "measured_cooked_unit_weight_g": null,
+      "source_unit_nutrients": {
+        "energy_kcal": 143.18519592285156,
+        "carb_g": 15.337715148925781,
+        "protein_g": 7.292043685913086,
+        "fat_g": 5.597134113311768,
+        "fibre_g": 6.805703163146973
+      },
+      "internal_consistency_checks": {
+        "energy_kcal": {
+          "absolute_difference": 5.0292968775e-06,
+          "pass": true
+        },
+        "carb_g": {
+          "absolute_difference": 7.66754148596e-08,
+          "pass": true
+        },
+        "protein_g": {
+          "absolute_difference": 1.7023086549008e-07,
+          "pass": true
+        },
+        "fat_g": {
+          "absolute_difference": 2.593040459092e-07,
+          "pass": true
+        },
+        "fibre_g": {
+          "absolute_difference": 6.42776493048e-08,
+          "pass": true
+        }
+      },
+      "duplicate_mapped_ingredient_groups": 0,
+      "recorded_ingredient_conflicts": [
+        "dairy"
+      ],
+      "allergen_absence_verified": false,
+      "ingredient_names": [
+        "Whole pulses",
+        "Garlic",
+        "Ginger",
+        "Black cardamom",
+        "Clove",
+        "Cumin seeds",
+        "Pepper corns",
+        "Turmeric powder",
+        "Garam masala",
+        "Red chilli powder",
+        "Cinnamon",
+        "Salt",
+        "Water",
+        "Ghee/oil"
+      ],
+      "ingredients": [
+        {
+          "source_row": 5839,
+          "name": "Whole pulses",
+          "amount": 30,
+          "unit": "g",
+          "mapped_food_code": "B011",
+          "mapped_food_name": "Green gram, whole (Vigna radiata)"
+        },
+        {
+          "source_row": 5840,
+          "name": "Garlic",
+          "amount": 0.63,
+          "unit": "g",
+          "mapped_food_code": "G012",
+          "mapped_food_name": "Garlic, small clove (Allium sativum)"
+        },
+        {
+          "source_row": 5841,
+          "name": "Ginger",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "G014",
+          "mapped_food_name": "Ginger, fresh (Zingiber officinale)"
+        },
+        {
+          "source_row": 5842,
+          "name": "Black cardamom",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G021",
+          "mapped_food_name": "Cardamom, black (Elettaria cardamomum)"
+        },
+        {
+          "source_row": 5843,
+          "name": "Clove",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G023",
+          "mapped_food_name": "Cloves (Syzygium aromaticum)"
+        },
+        {
+          "source_row": 5844,
+          "name": "Cumin seeds",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G025",
+          "mapped_food_name": "Cumin seeds (Cuminum cyminum)"
+        },
+        {
+          "source_row": 5845,
+          "name": "Pepper corns",
+          "amount": 0.25,
+          "unit": "tsp",
+          "mapped_food_code": "G031",
+          "mapped_food_name": "Pepper, black (Piper nigrum)"
+        },
+        {
+          "source_row": 5846,
+          "name": "Turmeric powder",
+          "amount": 0.17,
+          "unit": "tsp",
+          "mapped_food_code": "G033",
+          "mapped_food_name": "Turmeric powder (Curcuma domestica)"
+        },
+        {
+          "source_row": 5847,
+          "name": "Garam masala",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G523",
+          "mapped_food_name": "Garam masala"
+        },
+        {
+          "source_row": 5848,
+          "name": "Red chilli powder",
+          "amount": 0.125,
+          "unit": "tsp",
+          "mapped_food_code": "G516",
+          "mapped_food_name": "Chilli powder"
+        },
+        {
+          "source_row": 5849,
+          "name": "Cinnamon",
+          "amount": 1,
+          "unit": "g",
+          "mapped_food_code": "G518",
+          "mapped_food_name": "Cinnamon, ground"
+        },
+        {
+          "source_row": 5850,
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "mapped_food_code": "G528",
+          "mapped_food_name": "Salt"
+        },
+        {
+          "source_row": 5851,
+          "name": "Water",
+          "amount": 180,
+          "unit": "ml",
+          "mapped_food_code": "K505",
+          "mapped_food_name": "Water, distilled"
+        },
+        {
+          "source_row": 5852,
+          "name": "Ghee/oil",
+          "amount": 5,
+          "unit": "g",
+          "mapped_food_code": "T506",
+          "mapped_food_name": "Ghee, butter"
+        }
+      ],
+      "source_locators": {
+        "nutrients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/INDB.xlsx",
+          "sheet": "Nutrient Data",
+          "row": 523
+        },
+        "servings": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes_servingsize.xlsx",
+          "sheet": "Sheet1",
+          "row": 594
+        },
+        "ingredients": {
+          "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-/blob/main/recipes.xlsx",
+          "sheet": "Sheet1",
+          "rows": [
+            5839,
+            5840,
+            5841,
+            5842,
+            5843,
+            5844,
+            5845,
+            5846,
+            5847,
+            5848,
+            5849,
+            5850,
+            5851,
+            5852
+          ]
+        }
+      },
+      "serving_source_remarks": [
+        null,
+        null
+      ],
+      "flags": [
+        "Ghee/oil alternative mapped to ghee; do not present as an oil-only or dairy-free recipe."
+      ],
+      "human_review_status": "pending",
+      "clinical_validation": false
+    }
+  ]
+}

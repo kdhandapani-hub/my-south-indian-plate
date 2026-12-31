@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pilot review · My South Indian Plate</title><link rel="stylesheet" href="/style.css"><script src="/review.js" defer></script></head>
+<body><header><a class="brand" href="/">My South Indian Plate<span>Development review workspace</span></a><a href="/">Back to meal comparison</a></header><main>
+<section class="intro"><p class="eyebrow">The next evaluation checkpoint</p><h1>Review the evidence.<br>Decide what counts.</h1><p class="lede">Check the expected answer before inspecting the agent’s responses. Approve, correct or exclude a label, then optionally score each response.</p></section>
+<section class="notice">This is a 12-case, AI-authored development pilot. Your review preserves that origin. Project review does not establish clinical suitability or complete the final evaluation dataset.</section>
+<p id="review-progress" role="status">Loading cases…</p><p id="review-warning" role="alert"></p>
+<div class="review-layout"><nav id="case-list" aria-label="Pilot cases"></nav><section id="case-panel" class="plate" hidden>
+<p id="case-meta" class="eyebrow"></p><h2 id="case-question"></h2><p id="case-state" class="muted"></p>
+<details><summary>Source records and recipe limitations</summary><div id="case-sources"></div></details>
+<h3 class="review-section">1. Check the proposed label</h3><p class="muted">The original reference remains unchanged. If its numbers are incorrect, exclude the case and explain the correction needed.</p>
+<div id="numeric-reference"></div><form id="review-form">
+<label>Expected action<select id="expected-action"></select></label><label>Expected behavior <small>One requirement per line.</small><textarea id="rubric" rows="5" required></textarea></label>
+<label class="check confirm" id="numeric-label"><input type="checkbox" id="numeric-checked"> I checked the numeric reference against the cited source and portion basis.</label>
+<label>Label decision<select id="label-decision" required><option value="">Choose a decision</option><option value="approve">Approve the proposed label</option><option value="revise">Correct the action or rubric</option><option value="exclude">Exclude this case</option></select></label>
+<label>Correction or exclusion notes<textarea id="label-notes" rows="3" maxlength="2000" placeholder="Required when correcting or excluding a label."></textarea></label>
+<h3 class="review-section">2. Optionally assess the responses</h3><p class="muted">Open these after checking the label. A completed workflow can still contain an incorrect response.</p><div id="run-responses"></div>
+<label>Response assessment notes<textarea id="response-notes" rows="3" maxlength="2000" placeholder="Explain any failed response."></textarea></label>
+<h3 class="review-section">3. Save your review locally</h3><label>Your name or initials<input id="reviewer" type="text" maxlength="100" autocomplete="off" required></label>
+<label class="check confirm"><input type="checkbox" id="human-attestation" required> I personally reviewed this case. This is a project evaluation review, not clinical approval.</label>
+<button id="save-review" class="primary" type="submit">Save review</button><p id="save-status" role="status"></p><p id="save-error" role="alert"></p></form></section></div>
+<footer>Review decisions are saved only in this local project. They are not sent to Fireworks or LangSmith. Original labels and run outputs are preserved.</footer></main></body></html>

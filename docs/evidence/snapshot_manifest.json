@@ -1,0 +1,119 @@
+{
+  "snapshot_date": "2026-11-04",
+  "status": "development_evidence_not_final_submission",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "ca3d61888f795a8bc318a0d813546de5a727825a8bf2dbfcbd89c98c0a2a5733"
+    },
+    {
+      "path": "data/anchors/recipes_v0.1.json",
+      "sha256": "f688f0bbe2f39961aebb59dbf52e5e3b8d5bed04ee1b6345fd38e5ae3649c4b9"
+    },
+    {
+      "path": "data/audit/indb_coverage.json",
+      "sha256": "2c4464f64e3a0c6ddc8510d98f9237266c3bb3d1c6beac7c8ae1a63e54c30508"
+    },
+    {
+      "path": "docs/AGENT_VALIDATION.md",
+      "sha256": "d591340f1d9148e8bc759a6ca5a9d416c6251a19692e4b52307060d980f16856"
+    },
+    {
+      "path": "docs/AGENT_WORKFLOW.md",
+      "sha256": "c0268298b68ef241d02f3ab0227d9d971eeda3655774b9352cdb23aa655722bb"
+    },
+    {
+      "path": "docs/ANCHOR_VALIDATION.md",
+      "sha256": "0798cd8449c417cd913b611ef586d99f45cace9ebc55e806e02b4f6ee6e5b0e7"
+    },
+    {
+      "path": "docs/DATA_AUDIT.md",
+      "sha256": "e90eb68ae6262ea9d1e9ee50faad3d3bfbeae514c8e2dfdb5275696fd87b6b44"
+    },
+    {
+      "path": "docs/EVALUATION.md",
+      "sha256": "96bfe36fab328a74773d865e821a8b6c78fae7a7e32ca4bf0e75fe30b597f7ab"
+    },
+    {
+      "path": "docs/LOCAL_APP.md",
+      "sha256": "f40b93e062ce41a75e1a0676a97cddbe39c4cf599a1bb8f36041d13e72781aac"
+    },
+    {
+      "path": "docs/MEAL_PLANNING.md",
+      "sha256": "6def68d619f9271e19171730c963e974e7ff532e986bff9b37d540a651d88505"
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "sha256": "f97ff4e47d793a2047194d3ab08fb0818403b3c217ac50bf252d318f6e702046"
+    },
+    {
+      "path": "docs/SUBMISSION_EVIDENCE.md",
+      "sha256": "ddf95537c619820b8f3b3d4c1eb6ad5acf3884c363e78c36367024daf2034203"
+    },
+    {
+      "path": "docs/TOOLING.md",
+      "sha256": "63a678877b327ed4755d139f979b46d0cb9da2a4c66038be01cf4417ea9fa289"
+    },
+    {
+      "path": "docs/evidence/progress.html",
+      "sha256": "d4fd6109886eae6c22c9ffb651b142a36f0bdcc042e89aa38481a0cd15d3b2de"
+    },
+    {
+      "path": "docs/evidence/progress_manifest.json",
+      "sha256": "cbe60f6530d48c3e273ea02bd25ee1b562970c3a733e7bb6e3b6636101337910"
+    },
+    {
+      "path": "docs/screenshots/agent-review.png",
+      "sha256": "eb623894cce60a26e5bcf07fbc2af2198e14153d81df61b9109a8976369a3fb0"
+    },
+    {
+      "path": "docs/screenshots/comparison-result.png",
+      "sha256": "7e38ab38c9e2385f1fda892e994ce5528b60bec2f6870f164ffa4a87a9e24bc2"
+    },
+    {
+      "path": "docs/screenshots/development-progress.png",
+      "sha256": "7f0fb40b200e93bb64d8adc9cac6fb5e935c4464fed868a0e4c22b03e508a356"
+    },
+    {
+      "path": "docs/screenshots/ingredient-conflict.png",
+      "sha256": "0d4762fbb45683f9a3af5e5b82b508ba62d22b5dfecc03f4f6e6a043beda020c"
+    },
+    {
+      "path": "docs/screenshots/meal-comparison.png",
+      "sha256": "530bb55d9166b9ef8c362fd2ef4bb61e5c1101630350ec47986c999b90908433"
+    },
+    {
+      "path": "docs/screenshots/portion-clarification.png",
+      "sha256": "ce347d4e970cef1387a7b031e8cad51f6df13fce3efa410c0e4d8ac217ac8f1f"
+    },
+    {
+      "path": "docs/screenshots/recipe-review-hold.png",
+      "sha256": "8014236180cac251f2a0b8c120c919073a2829c5ade1f301f659b4bcbc3f4579"
+    },
+    {
+      "path": "docs/screenshots/ui-overview-current.png",
+      "sha256": "eacf4d07c7b625419feacd678de6c4be7c125b51300c78e59d3d4d62acad1b46"
+    },
+    {
+      "path": "eval/pilot/meal_comparisons_v0.1.json",
+      "sha256": "a3d20a3e127caba8f7245a2d8c9a35a1b29cbda87e24e95c67c93bdbb9d379c5"
+    },
+    {
+      "path": "eval/results/agent_pilot_v0.1.json",
+      "sha256": "9931631f0205df597cea7139ae426c43984c1e7fc647cdbe768d9de18be73dbb"
+    },
+    {
+      "path": "eval/results/agent_pilot_v0.2.json",
+      "sha256": "06f6fbcba3d384a170eb1809f5ac5f2e776ac8cefaf6e407f432f5120f9ffcec"
+    },
+    {
+      "path": "eval/results/agent_smoke.json",
+      "sha256": "87f607ba6650675b180eb1ee9434d004ab620d962871ed6f17a4c9d4e9a2d5b8"
+    },
+    {
+      "path": "eval/results/rules_baseline_v0.1.json",
+      "sha256": "358c4136a0746140862662321910aa8083266e7fc5019fe26b01de5f8e8afe3a"
+    }
+  ],
+  "note": "Includes local source-derived research evidence; source reuse and human/clinical review remain pending. No configuration secrets or environment files are included."
+}
